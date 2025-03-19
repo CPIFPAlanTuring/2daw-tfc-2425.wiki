@@ -2,7 +2,7 @@
 
 El alumnado deberá tener en cuenta los siguientes apartados a la hora de realizar el proyecto:
 
-## Requisitos Mínimos
+# Requisitos Mínimos
 
 * El despliegue se debe realizar de manera obligatoria en AWS.
   1. Se deberá realizar en al menos una instancia **EC2**. Alternativamente el alumno puede decidir usar **EKS** o **ECS**.
@@ -13,7 +13,7 @@ El alumnado deberá tener en cuenta los siguientes apartados a la hora de realiz
   2. Deberá funcionar en **HTTPS**.
 
 Para alcanzar una calificación superior en el módulo de Despliegue de Aplicaciones Web se deben implementar alguno de los requisitos adicionales.
-## Requisitos adicionales
+# Requisitos adicionales
 * Adicionalmente se podrá hacer uso de:
   1. Se puede usar **RDS** para alojar el Servidor de Base de Datos
   2. Se puede alojar la base de datos en un servidor EC2 dedicado o una instancia con un SGBD en Docker.
