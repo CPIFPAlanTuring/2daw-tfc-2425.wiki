@@ -2,12 +2,12 @@
 **Docente: Antonio J. Sánchez**
 
 ## Requisitos Básicos
-Utilizando **Laravel 11**, desarrollar una aplicación web de temática libre que contemple, **como mínimo**, dos perfiles: **usuario** y **administrador**. Además, se desarrollará una API REST que proporcione servicios para interactuar con clientes externos.. 
+Utilizando **Laravel 11/12**, desarrollar una aplicación web de temática libre que contemple, **como mínimo**, dos perfiles: **usuario** y **administrador**. Además, se desarrollará una API REST que proporcione servicios para interactuar con clientes externos.. 
 
 ## Tecnologías utilizadas
 * PHP
 * MySQL/MariaDB
-* Laravel 10
+* Laravel 11/12
 * Laravel Breeze / Laravel Jetstream
 * Blade
 * Laravel Sanctum
