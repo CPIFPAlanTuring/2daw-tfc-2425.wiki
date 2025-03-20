@@ -4,7 +4,7 @@
 **1\. Introducción**
 --------------------
 
-El objetivo de este proyecto es desarrollar la parte cliente de una aplicación web utilizando **Angular 16+**. La aplicación debe cumplir con los requisitos funcionales, técnicos y de despliegue establecidos en la normativa del proyecto y en el módulo de **Despliegue de Aplicaciones Web**.
+El objetivo de este proyecto es desarrollar la parte cliente de una aplicación web utilizando el framework **Angular** o cualquier otro entorno visto en la empresa.
 
 Este documento especifica los requisitos mínimos que deben cumplirse y los requisitos adicionales para obtener una calificación superior.
 
@@ -27,12 +27,11 @@ Este documento especifica los requisitos mínimos que deben cumplirse y los requ
 ### **2.2. Gestión de Rutas y Navegación**
 
 -   Uso del **módulo de routing** (`RouterModule`) con navegación entre componentes.
--   **No es necesario implementar lazy loading**, ya que no se ha visto en clase.
 
 ### **2.3. Autenticación y Seguridad**
 
--   Implementación de **login** y **registro de usuarios** con validación en la API (Flask o PHP).
--   Uso de **JWT Token** almacenado en **LocalStorage** o **SessionStorage**.
+-   Implementación de **login** y **registro de usuarios**.
+-   Uso de **Token** almacenado en **LocalStorage** o **SessionStorage**.
 -   Implementación de un **módulo de administración** accesible solo por usuarios con rol de administrador.
 
 ### **2.4. Comunicación entre Componentes**
@@ -47,22 +46,15 @@ Este documento especifica los requisitos mínimos que deben cumplirse y los requ
 -   El consumo de API se debe utilizar **para rellenar automáticamente los contenidos de la aplicación**, facilitando así su prueba.
 -   Manejo de errores en las peticiones mediante `try...catch`.
 
-### **2.6. Almacenamiento en el Navegador**
+### **2.6. Almacenamiento y persistencia de datos**
 
--   Uso de **LocalStorage y SessionStorage** para la gestión del acceso de usuarios con **tokens de autenticación**.
--   Implementación de **IndexedDB** con la librería **idx** para almacenamiento estructurado.
+-   Implementación de **IndexedDB** con la librería **idx** para almacenamiento estructurado, en la medida de lo posible.
+-   **Conexión con API implementada en PHP ** para gestión de una base de datos en **MySQL**.
 
-### **2.7. Programación Orientada a Objetos**
-
--   Uso de **clases y módulos** en TypeScript para estructurar el código de manera modular.
--   **No se ha visto en clase la implementación de estructuras de datos gestionadas con Programación Orientada a Objetos (POO)**.\
-    Por lo tanto, no es obligatorio su uso en la aplicación.
-
-### **2.8. Despliegue y Documentación**
+### **2.7. Despliegue y Documentación**
 
 -   Los alumnos deberán desplegar la aplicación cliente en **GitHub Pages o Netlify**, ya que se ha visto en clase.
 -   La aplicación cliente se conectará a la API desplegada en un servidor, mediante **HttpClient**, aplicando una arquitectura **CSR (Client Side Rendering)**.\
-    **(Nota: Esto es correcto. CSR implica que la renderización de la aplicación ocurre en el navegador y solo se solicita la información a la API cuando sea necesario).**
 -   Se deberá documentar el proceso de despliegue en el **README**, incluyendo:
     -   Instrucciones detalladas para desplegar en **GitHub Pages o Netlify**.
     -   Capturas de pantalla o material multimedia explicativo.
@@ -94,8 +86,7 @@ Para aquellos alumnos que deseen una mayor calificación y profundizar en el des
 
 -   En clase se han visto:
     -   **Cookies, LocalStorage, SessionStorage e IndexedDB**.
-    -   **Conexión con API implementada en PHP y Flask (Python)** para gestión de una base de datos en **MySQL**.
--   Para una implementación más avanzada, se puede incluir **manejo de roles y permisos** en el backend.
+    -   **Conexión con API implementada en Flask (Python)** para gestión de una base de datos en **MySQL**.
 
 ### **3.5. Automatización del Despliegue**
 
