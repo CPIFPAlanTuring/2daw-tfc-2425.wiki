@@ -11,127 +11,69 @@ Este documento especifica los requisitos mínimos que deben cumplirse y los requ
 * * * * *
 
 **2\. Requisitos Mínimos**
+
 --------------------------
 
 ### **2.1. Estructura y Configuración del Proyecto**
 
--   El proyecto debe ser generado con **Angular CLI 16+**.
--   Se debe emplear **Git y GitHub** para el control de versiones, subiendo código actualizado semanalmente.
--   Se usará el **sistema de construcción propio de Angular** (esbuild o webpack según la versión).
--   Se requiere un **README** en GitHub con:
-    -   Título y descripción del proyecto.
-    -   Objetivos y tecnologías utilizadas.
-    -   Bitácora de tareas realizadas por cada integrante.
-    -   Bibliografía y enlaces a documentación de apoyo.
+-   Se debe usar **Angular CLI 16+**.
+
+-   Se empleará el **sistema de construcción propio de Angular** (esbuild o webpack según la versión).
 
 ### **2.2. Gestión de Rutas y Navegación**
 
--   Uso del **módulo de routing** (`RouterModule`) con navegación entre componentes.
+-   Uso del **módulo de routing** (`RouterModule`) con navegación entre componentes.
 
-### **2.3. Autenticación y Seguridad**
+-   **No es necesario implementar lazy loading**, ya que no se ha visto en clase.
 
--   Implementación de **login** y **registro de usuarios**.
--   Uso de **Token** almacenado en **LocalStorage** o **SessionStorage**.
--   Implementación de un **módulo de administración** accesible solo por usuarios con rol de administrador.
+### **2.3. Comunicación entre Componentes**
 
-### **2.4. Comunicación entre Componentes**
+-   Se recomienda el uso de **Observables**, pero en función del tipo de comunicación, se podrán emplear **decoradores (`@Input()`, `@Output()`)**.
 
--   Preferiblemente se debe utilizar **Observables** para la comunicación entre componentes.
--   Dependiendo de la necesidad del componente y la estructura de comunicación, se podrán usar **decoradores** (`@Input()`, `@Output()`).
+### **2.4. Consumo de API REST**
 
-### **2.5. Consumo de API REST**
+-   Uso de **HttpClientModule** para realizar peticiones a la API.
 
--   Uso de **HttpClientModule** para realizar peticiones a la API.
--   Implementación de **métodos GET, POST, PUT y DELETE** para gestionar datos desde el cliente.
--   El consumo de API se debe utilizar **para rellenar automáticamente los contenidos de la aplicación**, facilitando así su prueba.
--   Manejo de errores en las peticiones mediante `try...catch`.
+-   El consumo de API debe permitir **rellenar automáticamente los contenidos de la aplicación** para facilitar su prueba.
 
-### **2.6. Almacenamiento y persistencia de datos**
+### **2.5. Almacenamiento y persistencia de datos**
 
--   Implementación de **IndexedDB** con la librería **idx** para almacenamiento estructurado, en la medida de lo posible.
--   **Conexión con API implementada en PHP ** para gestión de una base de datos en **MySQL**.
+-   Uso de **LocalStorage y SessionStorage** para la gestión del acceso mediante **tokens de autenticación**.
 
-### **2.7. Despliegue y Documentación**
+-   Implementación de **IndexedDB** con la librería **idx** si se requiere almacenamiento estructurado adicional.
 
--   Los alumnos deberán desplegar la aplicación cliente en **GitHub Pages o Netlify**, ya que se ha visto en clase.
--   La aplicación cliente se conectará a la API desplegada en un servidor, mediante **HttpClient**, aplicando una arquitectura **CSR (Client Side Rendering)**.\
--   Se deberá documentar el proceso de despliegue en el **README**, incluyendo:
-    -   Instrucciones detalladas para desplegar en **GitHub Pages o Netlify**.
-    -   Capturas de pantalla o material multimedia explicativo.
-    -   URL del despliegue.
+-   **Conexión con API implementada en PHP o Flask (Python)** para la gestión de datos en una **base de datos MySQL**.
+
+### **2.6. Despliegue y Documentación**
+
+-   El **cliente** se desplegará en **GitHub Pages o Netlify**, conectándose a la API mediante **HttpClient** en una arquitectura **CSR (Client Side Rendering)**.
 
 * * * * *
 
 **3\. Requisitos Adicionales (Para un Desarrollo en Angular Moderno 17, 18, 19)**
----------------------------------------------------------------------------------
 
-Para aquellos alumnos que deseen una mayor calificación y profundizar en el desarrollo moderno con Angular, se establecen los siguientes requisitos adicionales:
+---------------------------------------------------------------------------------
 
 ### **3.1. Uso de Angular Moderno**
 
--   Implementación utilizando **Angular 17, 18 o 19**.
--   **No se ha visto en clase**, pero se recomendó un curso donde se desarrolla un **CRUD de personajes de Marvel**, similar al que se hizo en clase con **Dragon Ball Z**.
+-   Se permite el uso de **Angular 17, 18 o 19**, aunque **no se ha visto en clase**.
+
+-   Se recomendó un curso con un **CRUD de personajes de Marvel**, similar al realizado en clase con **Dragon Ball Z**.
 
 ### **3.2. Optimización de Estado y Reactividad**
 
--   En clase se han visto **Decoradores (`@Input`, `@Output`) y Observables**.
-    -   Se podrá optimizar el código migrando a **Señales (Signals)** en Angular 17+ si el alumno lo desea.
+-   Se han visto **Decoradores (`@Input`, `@Output`) y Observables**.
+
+-   Se podrá optar por **Señales (Signals)** en Angular 17+ para optimizar el código.
 
 ### **3.3. Uso de Material Design o Componentes UI Avanzados**
 
--   En clase se ha utilizado **Bootstrap**.
--   Se recomienda que los estudiantes investiguen **Material Design** o **PrimeNG** para mejorar la interfaz gráfica.
+-   En clase se ha usado **Bootstrap**.
+
+-   Se recomienda investigar **Material Design o PrimeNG** para mejorar la interfaz gráfica.
 
 ### **3.4. Persistencia y Seguridad Avanzadas**
 
--   En clase se han visto:
-    -   **Cookies, LocalStorage, SessionStorage e IndexedDB**.
-    -   **Conexión con API implementada en Flask (Python)** para gestión de una base de datos en **MySQL**.
+-   Se han trabajado **Cookies, LocalStorage, SessionStorage e IndexedDB**.
 
-* * * * *
-
-**4\. Entrega y Evaluación**
-----------------------------
-
-### **4.1. Entrega**
-
-Cada equipo deberá entregar:
-
-1.  **Código fuente** en un **repositorio privado de GitHub**, con acceso al profesorado.
-
-2.  **README documentado** con:
-
-    -   Título, descripción y tecnologías utilizadas.
-    -   Bitácora de tareas detallada.
-    -   Instrucciones de despliegue en GitHub Pages o Netlify.
-    -   Capturas de pantalla del funcionamiento.
-    -   URL del despliegue.
-    -   URL de la landing page de la aplicación.
-
-3.  **Vídeo explicativo** subido a YouTube, Vimeo u otra plataforma, con:
-
-    -   Introducción al proyecto y su funcionalidad.
-    -   Explicación de la implementación técnica.
-    -   Demostración de uso.
-    -   Reflexión sobre dificultades y mejoras futuras.
-
-4.  **Presentación en PDF** con:
-
-    -   Nombre del proyecto.
-    -   Objetivos y funcionalidades clave.
-    -   Tecnologías utilizadas y su justificación.
-    -   Reparto de tareas (si es un grupo).
-    -   Dificultades encontradas y soluciones aplicadas.
-    -   Posibles mejoras futuras.
-
-### **4.2. Evaluación**
-
-Se evaluará considerando:
-
--   **Correcto funcionamiento** de la aplicación.
--   **Estructura del código y uso de buenas prácticas** en Angular.
--   **Implementación de los requisitos mínimos** especificados.
--   **Cumplimiento de la documentación exigida** (README, tutorial, vídeo y presentación).
--   **Incorporación de requisitos adicionales** (si aplica).
-
-**Nota:** Para poder presentar el proyecto, se deberá haber pasado por el **checkpoint obligatorio** en el que el equipo docente revisará el avance y sugerirá mejoras.
+-   Se ha implementado **conexión con API en PHP o Flask (Python)** para gestionar una **base de datos MySQL**.
