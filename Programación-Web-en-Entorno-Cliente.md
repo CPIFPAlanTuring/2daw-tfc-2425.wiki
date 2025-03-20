@@ -88,10 +88,6 @@ Para aquellos alumnos que deseen una mayor calificación y profundizar en el des
     -   **Cookies, LocalStorage, SessionStorage e IndexedDB**.
     -   **Conexión con API implementada en Flask (Python)** para gestión de una base de datos en **MySQL**.
 
-### **3.5. Automatización del Despliegue**
-
--   **No se ha visto en clase** y pertenece al módulo de Despliegue de Aplicaciones Web, por lo que **no es necesario**.
-
 * * * * *
 
 **4\. Entrega y Evaluación**
@@ -111,12 +107,14 @@ Cada equipo deberá entregar:
     -   Capturas de pantalla del funcionamiento.
     -   URL del despliegue.
     -   URL de la landing page de la aplicación.
+
 3.  **Vídeo explicativo** subido a YouTube, Vimeo u otra plataforma, con:
 
     -   Introducción al proyecto y su funcionalidad.
     -   Explicación de la implementación técnica.
     -   Demostración de uso.
     -   Reflexión sobre dificultades y mejoras futuras.
+
 4.  **Presentación en PDF** con:
 
     -   Nombre del proyecto.
