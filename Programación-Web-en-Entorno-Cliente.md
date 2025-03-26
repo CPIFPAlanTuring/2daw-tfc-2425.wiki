@@ -1,6 +1,7 @@
-**Especificación de Requisitos para la Implementación del Entorno Cliente en Angular 16+**
-==========================================================================================
 
+**Especificación de Requisitos para la Implementación del Entorno Cliente**
+==========================================================================================
+# Turno de Mañana
 **1\. Introducción**
 --------------------
 
@@ -83,3 +84,6 @@ Para aquellos alumnos que deseen una mayor calificación y profundizar en el des
 ### **3.5. Automatización del Despliegue**
 
 -   **No se ha visto en clase** y pertenece al módulo de Despliegue de Aplicaciones Web, por lo que **no es necesario**.
+
+# Turno de Tarde
+TBC
