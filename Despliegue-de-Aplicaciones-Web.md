@@ -11,6 +11,8 @@ El alumnado deberá tener en cuenta los siguientes apartados a la hora de realiz
 * Al menos se debe tener **un servidor web y/o de aplicaciones** con todo los recursos integrados (lenguaje de programación, BBDD, servidor web). 
   1. Debe tener una **IP elástica asignada** y ser accesible mediante **SSH**. 
   2. Deberá funcionar en **HTTPS**.
+* Se debe especificar la infraestructura en Terraform o AWS CloudFormation.
+* Se deben especificar el despliegue mediante Pipelines de GitHub Actions o Jenkins
 
 Para alcanzar una calificación superior en el módulo de Despliegue de Aplicaciones Web se deben implementar alguno de los requisitos adicionales.
 # Requisitos adicionales
